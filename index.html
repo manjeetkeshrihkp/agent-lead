@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Admission Cell - Lead Message Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>College Admission Cell</h1>
+      <p class="subtitle">Generate a lead follow-up message and send it directly on WhatsApp.</p>
+
+      <form id="leadForm" class="card">
+        <h2>Visit Details</h2>
+        <div class="grid">
+          <label>Date
+            <input type="date" id="date" required />
+          </label>
+          <label>Name of Intern
+            <input type="text" id="internName" placeholder="Intern name" required />
+          </label>
+          <label>Registration Name
+            <input type="text" id="registrationName" required />
+          </label>
+          <label>Lead
+            <input type="text" id="lead" required />
+          </label>
+          <label>Token No
+            <input type="text" id="tokenNo" required />
+          </label>
+          <label>Visit
+            <input type="text" id="visit" required />
+          </label>
+          <label>Name (Visit)
+            <input type="text" id="visitName" required />
+          </label>
+          <label>Course
+            <input type="text" id="course" required />
+          </label>
+          <label>Counselor (Visit)
+            <input type="text" id="visitCounselor" required />
+          </label>
+          <label>Concerned Person
+            <input type="text" id="concernedPerson" required />
+          </label>
+          <label>Place Visit
+            <input type="text" id="placeVisit" required />
+          </label>
+          <label>Start Time (Visit)
+            <input type="time" id="visitStartTime" required />
+          </label>
+          <label>End Time (Visit)
+            <input type="time" id="visitEndTime" required />
+          </label>
+        </div>
+
+        <h2>Admission Process</h2>
+        <div class="grid">
+          <label>Name (Admission)
+            <input type="text" id="admissionName" required />
+          </label>
+          <label>Lead# (Admission)
+            <input type="text" id="admissionLead" required />
+          </label>
+          <label>Enrollment Number
+            <input type="text" id="enrollmentNumber" required />
+          </label>
+          <label>Counselor (Admission)
+            <input type="text" id="admissionCounselor" required />
+          </label>
+          <label>Start Time (Admission)
+            <input type="time" id="admissionStartTime" required />
+          </label>
+          <label>End Time (Admission)
+            <input type="time" id="admissionEndTime" required />
+          </label>
+        </div>
+
+        <button type="submit" class="primary">Generate Message</button>
+      </form>
+
+      <section class="card">
+        <h2>Generated WhatsApp Message</h2>
+        <textarea id="messagePreview" rows="14" readonly placeholder="Your generated message will appear here..."></textarea>
+        <a id="whatsappLink" class="primary disabled" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">Send on WhatsApp</a>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
